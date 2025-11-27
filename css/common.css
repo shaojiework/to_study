@@ -1,0 +1,340 @@
+.wrapper{
+    margin: 0 auto;
+    width: 1240px;
+    /* background-color: pink; */
+}
+.shortcut{
+    height: 52px;
+    background-color: #333333;
+}
+.shortcut .wrapper{
+    display: flex;
+    height: 52px;
+    /* background-color: red; */
+    justify-content: end;
+
+}
+.shortcut .wrapper ul{
+    display: flex;
+}
+.shortcut .wrapper li{
+    width: 86px;
+
+    /* background-color: pink; */
+}
+.shortcut .wrapper a{  
+    display: block;
+    width: 86px;
+    height: 20px;
+    font-size: 14px;
+    font-family: PingFang SC;
+    text-align: center;
+    border-right: 0.5px solid white;
+    color: #fff;
+    margin-top: 15px;
+
+}
+.shortcut .wrapper a:hover{
+    color: #5EB69C;
+}
+.shortcut .wrapper li:last-child{
+    border-right: none;
+}
+.shortcut .wrapper li span{
+    margin-right: 4px;
+    vertical-align: middle;
+    color: red;
+}
+/* header区域 */
+.header{
+    display: flex;
+}
+.header .logo{
+    width: 200px;
+    height: 88px;
+    margin-top: 22px;
+
+}
+.header .logo a{
+    display: block;
+    font-size: 0;
+    width: 200px;
+    height: 88px;
+    background-image: url(../images/logo.png);
+}
+.header .nav ul{
+    display: flex;
+    margin-left: 41px;
+    margin-top: 55px;
+}
+.header .nav li a{
+    font-family: PingFangSC-Regular;
+    font-size: 16px;
+    color: #333333;
+    width: 32px;
+    height: 22px;
+    margin-right: 48px;
+    padding-bottom: 10px;
+
+}
+.header .nav li a:hover{
+    color: #5EB69C;
+    border-bottom: 2px solid  #5EB69C;
+}
+.header .search{
+    display: flex;
+    margin-top: 55px;
+    width: 170px;
+    height: 34px;
+    vertical-align: middle;
+    margin-left: 28px;
+    border-bottom: 2px solid #F4F4F4;
+}
+.header .search span{
+    display: block;
+
+
+}
+.header .search .icon-search{
+   font-size: 18px;
+   margin-bottom: 11px;
+   margin-right: 8px;
+   
+}
+.header .search input{
+    cursor: pointer;
+    flex: 1;
+    width: 0;
+    height: 34px;
+    line-height: 34px;
+    border-bottom: 2px solid #F4F4F4;
+}
+.header .search input::placeholder{
+    font-family: PingFangSC-Regular;
+    font-size: 16px;
+    color: #CCCCCC;
+}
+.header .cart{
+    display: flex;
+    position: relative;
+    margin-top: 54px;
+    margin-left: 45px;
+}
+.header .cart a{
+    display: block;
+    font-size: 24px;
+
+}
+.cart i{
+    position: absolute;
+    top:1px;
+    left: 15px;
+    background: #E26237;
+    height: 15px;
+    padding: 0 5px;
+    line-height: 15px;
+    border-radius: 7.5px;
+    font-family: PingFangSC-Regular;
+    font-size: 14px;
+    color: #FFFEFE;
+}
+/* banner区域 */
+.banner{
+    background-color: #F5F5F5;
+}
+.banner .wrapper{
+    /* background-color: pink; */
+    height: 500px;
+    display: flex;
+    overflow: hidden;
+    position: relative;
+}
+.banner .subnav{
+    opacity: 0.42;
+    background: #000000;
+    width: 250px;
+    height: 500px;
+    position: absolute;
+    left: 0;
+}
+.banner .subnav li a{
+    display: flex;
+    justify-content: space-between;
+    height: 50px;
+    line-height: 50px;
+    padding-left: 29px;
+    padding-right: 12px;
+    font-family: PingFangSC-Medium;
+    font-size: 14px;
+    color: #FFFFFF;
+}
+.banner .iconfont{
+    font-size: 10px;  
+}
+.banner .subnav li a:hover{
+    background-color:  #00BE9A;
+}
+.banner .pic li img{
+    height: 500px;
+}
+.banner ol{
+    position: absolute;
+    bottom: 17px;
+    right: 16px;
+    display: flex;
+
+}
+.banner ol li{
+    width: 22px;
+    height: 22px;
+    background-color:rgba(255,255,255,0);
+    border-radius: 50%;
+    margin-left: 8px;
+    cursor: pointer;
+}
+.banner ol li i{
+    display: block;
+    width: 14px;
+    height: 14px;
+    background-color: rgba(255,255,255,0.5);
+    border-radius: 50%;
+    margin: 4px 4px;
+}
+.banner ol .current{
+    background-color:rgba(255,255,255,0.5);
+}
+.banner ol .current i{
+    background-color: #fff;
+}
+
+/* 生鲜区域 */
+.fresh .wrapper{
+    margin-top: 40px;
+    /* background-color: pink; */
+}
+.fresh .wrapper .title{
+    display: flex;
+    justify-content: space-between;
+}
+.fresh .title .left{
+    width: 60px;
+    height: 42px;
+    font-family: PingFangSC-Regular;
+    font-size: 30px;
+    color: #333333; 
+    margin-top: 60px;
+}
+.fresh .title .right{
+    display: flex;
+}
+.fresh .title ul{
+    display: flex;
+    margin-top: 70px;
+}
+.fresh .title li{
+    width: 46px;
+    height: 22.5px;
+    font-family: PingFangSC-Regular;
+    font-size: 16px;
+    color: #333333;
+    text-align: center;
+}
+.fresh .title li a{
+    display: block;
+    width: 46px;
+}
+.fresh .title .more{
+    margin-left: 65px;
+    margin-top: 70.5px;
+}
+.fresh .title .more a{
+    font-family: PingFangSC-Regular;
+    font-size: 16px;
+    color: #A1A1A1;
+}
+.fresh .title .active{
+    color: #FFFFFF;
+    background-color:  #00BE9A;
+}
+.content{
+    display: flex;
+    justify-content: space-between;
+    height: 610px;
+    margin-top: 20px;
+
+}
+.content .left{
+    width: 248px;
+    /* background-color: pink; */
+}
+.content .right{
+    width: 968px;
+    /* background-color: pink; */
+}
+.content .right ul{
+    display: flex;
+    flex-wrap: wrap;
+}
+.content .right li{
+    width: 242px;
+    height: 305px;
+    border: 2px solid #fff;
+    padding: 10px 21px 10px 21px;
+    position: relative;
+    overflow: hidden;
+}
+.content .right .pic{
+    width: 200px;
+    height: 180px;
+    margin-bottom: 10px;
+}
+.content .right .txt{
+    font-family: PingFangSC-Regular;
+    font-size: 16px;
+    color: #333333;
+}
+.content .right .price{
+    font-family: PingFangSC-Regular;
+    font-size: 22px;
+    color: #AF2F22;
+}
+.content .right span{
+    margin-left: 5px;
+
+}
+/* 过渡覆盖区域 */
+.content li .cover{
+    position: absolute;
+    left:0;
+    bottom:-86px;
+    width: 242px;
+    height: 84px;
+    background-color: #00BE9A;
+    text-align: center;
+    padding-top: 15px;
+    color: #fff;
+    transition: all 0.5s;
+}
+.content .cover p:nth-child(1){
+    font-size: 18px;
+}
+.content .cover p:nth-child(2){
+    margin: 3px auto 6px;
+    width: 120px;
+    height: 1px;
+    background-color: rgba(255,255,255,0.11);
+   
+}
+.content .cover p:nth-child(3){
+    font-size: 13px;
+}
+.content .cover p span{
+    font-size: 13px;
+}
+.content .right li:hover .cover{
+    bottom:0;
+}
+.content .right li:hover{
+    border: 2px solid #00BE9A;
+}
+

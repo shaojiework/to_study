@@ -1,0 +1,33 @@
+# 依赖包目录
+node_modules/
+vendor/
+
+# 打包/编译产物
+dist/
+build/
+out/
+
+# 环境配置文件（含敏感信息）
+.env
+.env.local
+.env.*.local
+
+# 日志与缓存
+logs/
+*.log
+.DS_Store  # macOS 系统自动生成的隐藏文件
+Thumbs.db  # Windows 系统自动生成的缩略图缓存
+
+# 编辑器配置（若团队不统一，建议忽略）
+.idea/
+.vscode/
+*.sublime-*
+
+# 临时文件
+tmp/
+temp/
+
+
+
+*.pem
+*.cer
